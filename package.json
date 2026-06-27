@@ -5,7 +5,8 @@
   "scripts": {
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build",
-    "lint": "vue-cli-service lint"
+    "lint": "vue-cli-service lint",
+    "start": "npx serve -s dist -l 8080"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.108.2",
